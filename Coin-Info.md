@@ -1,6 +1,6 @@
 ## **Stats & Information**  
 **Logo:**  
-![Flurbo](https://imgbb.com/"><img src="https://image.ibb.co/kfcDG5/bitcoin256.png)  
+![Flurbo](https://image.ibb.co/kfcDG5/bitcoin256.png)  
 **Total Supply:** 21,000,000  
 **Coin Name:** Flurbo  
 **Ticker:** FLB  
