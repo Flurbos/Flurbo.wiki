@@ -1,5 +1,7 @@
 **Welcome to the Flurbo wiki!**
 
+![Flurbo](https://image.ibb.co/itt3G5/bitcoin128.png)
+
 There is much to be done here, the help from any early adopters will be greatly appreciated.
 
 The development process will be a long one, with great advancements to come ( fair gambling protocol ), however currently the Flurbo's are more or less functional, With the below the next steps planned;
