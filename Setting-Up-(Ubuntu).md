@@ -88,16 +88,25 @@ Make your Config file similiar to this;
 
 and save.  
 
+_**If you can mine a block but it doesn't seem to submit it, then add following to the conf file**_  
+
+`connect=139.59.238.49`  
+`connect=174.138.82.68`  
+
 Now Rerun the QT again:  
   
 `./Flurbo/src/qt/flurbo-qt`  
  
  
-
 How to run without GUI:  
   
 `./Flurbo/src/flurbod`  
-  
+
+How to interact with Flurbod:  
+
+`./Flurbo/src/flurbo-cli help`  
+ 
+
 More info Coming Soon 
   
 Sources:  
