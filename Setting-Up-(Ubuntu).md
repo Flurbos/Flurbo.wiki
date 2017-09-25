@@ -1,13 +1,15 @@
 # Setting Up
 **Note: This guide is for building Flurbo Core on Ubuntu 16.04**
   
-Preperation:
+**Preperation:**  
+_can copy / paste each line exactly_  
 
 `sudo apt-get update`  
 `sudo apt-get upgrade`  
 
-Install Dependencies:
- 
+**Install Dependencies:**  
+ _can copy / paste each line exactly_  
+
 `sudo apt-get install -y build-essential libtool autotools-dev autoconf pkg-config libssl-dev`  
 `sudo apt-get install -y libboost-all-dev`  
 `sudo apt-get install -y libqt5gui5 libqt5core5a libqt5dbus5 qttools5-dev`  
@@ -21,22 +23,26 @@ Install Dependencies:
 `sudo apt-get install -y libevent-dev`  
 `sudo add-apt-repository ppa:bitcoin/bitcoin`
 
-Update Again  
+**Update Again**  
+_can copy / paste each line exactly_
   
 `sudo apt-get update`  
 
-Download Flurbo:  
+**Download Flurbo Repo**:  
+_can copy / paste each line exactly_
   
 `cd ~`  
-`git clone https://github.com/Flurbos/Flurbo.git`  
+`git clone https://github.com/Flurbos/flurbo.git`  
   
-Now do a little setting up for Berkeley DB:  
+**Now do a little setting up for Berkeley DB:**  
+_change /home/flurbo to the absolute path everything else stays the same_  
   
-`BITCOIN_ROOT="/home/Flurbo"`  
+`BITCOIN_ROOT="/home/flurbo"`  
 `BDB_PREFIX="${BITCOIN_ROOT}/db4"`  
 `mkdir -p $BDB_PREFIX`  
   
-Now we download Berkeley DB:  
+**Now we download Berkeley DB:**  
+_can copy / paste each line exactly_  
   
 `wget 'http://download.oracle.com/berkeley-db/db-4.8.30.NC.tar.gz'`  
 `tar -xzvf db-4.8.30.NC.tar.gz`  
@@ -47,7 +53,7 @@ Now we download Berkeley DB:
 
 Now you should be ready to Compile the Flurbo wallet!  
 
-`cd ~/Flurbos/`  
+`cd ~/flurbo/`  
 `./autogen.sh`  
 `./configure LDFLAGS="-L${BDB_PREFIX}/lib/" CPPFLAGS="-I${BDB_PREFIX}/include/"`  
 `make`  
@@ -56,7 +62,7 @@ You should be done :+1:
 
 if you hit an error here that says: **internal compiler error:** Killed (program cc1plus)  
 or virtual memory exhausted: Cannot allocate memory  
-then do the following (Whilst still in the /Flurbo/ directory):  
+then do the following (Whilst still in the ~/flurbo/ directory):  
 
 `free`  
 `dd if=/dev/zero of=/var/swap.img bs=1024k count=1000`  
@@ -68,15 +74,15 @@ then do the following (Whilst still in the /Flurbo/ directory):
 Compiling should then begin and finish all the way to the end.  
   
 ## How To Run Flurbo GUI Wallet  
-** First Time **  
+**First Time**  
 `cd ~`  
-`./Flurbo/src/qt/flurbo-qt`  
+`./flurbo/src/qt/flurbo-qt`  
 
 Close the program  
 Then Type the following in terminal:  
 `sudo nano ~/.flurbo/flurbo.conf`  
 
-Make your Config file similiar to this;  
+**Make your Config file similiar to this:**  
   
 `daemon=1`  
 `server=1`  
@@ -93,21 +99,21 @@ _**If you can mine a block but it doesn't seem to submit it, then add following 
 `connect=139.59.238.49`  
 `connect=174.138.82.68`  
 
-Now Rerun the QT again:  
+**Now Re-run the QT again:**  
   
-`./Flurbo/src/qt/flurbo-qt`  
+`./flurbo/src/qt/flurbo-qt`  
  
  
-How to run without GUI:  
+**How to run without GUI:**  
   
-`./Flurbo/src/flurbod`  
+`./flurbo/src/flurbod`  
 
-How to interact with Flurbod:  
+**How to interact with flurbod:**  
 
-`./Flurbo/src/flurbo-cli help`  
+`./flurbo/src/flurbo-cli help`  
  
 
-More info Coming Soon 
+**More info Coming Soon**  
   
 Sources:  
 https://github.com/bitcoin/bitcoin/blob/master/doc/build-unix.md  
