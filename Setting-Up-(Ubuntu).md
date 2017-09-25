@@ -58,7 +58,7 @@ Now you should be ready to Compile the Flurbo wallet!
 `./configure LDFLAGS="-L${BDB_PREFIX}/lib/" CPPFLAGS="-I${BDB_PREFIX}/include/"`  
 `make`  
 
-You should be done :+1:
+**You should be done** :+1:  
 
 if you hit an error here that says: **internal compiler error:** Killed (program cc1plus)  
 or virtual memory exhausted: Cannot allocate memory  
@@ -94,6 +94,8 @@ Then Type the following in terminal:
 
 and save.  
 
+## Other Problems  
+
 _**If you can mine a block but it doesn't seem to submit it, then add following to the conf file**_  
 
 `connect=139.59.238.49`  
@@ -103,6 +105,8 @@ _**If you can mine a block but it doesn't seem to submit it, then add following 
   
 `./flurbo/src/qt/flurbo-qt`  
  
+
+## Other ways to run  
  
 **How to run without GUI:**  
   
