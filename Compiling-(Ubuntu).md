@@ -39,7 +39,7 @@ _change /home/flurbo to the absolute path everything else stays the same_
   
 `BITCOIN_ROOT="/home/flurbo"`  
 `BDB_PREFIX="${BITCOIN_ROOT}/db4"`  
-`mkdir -p $BDB_PREFIX`  
+`sudo mkdir -p $BDB_PREFIX`  
   
 **Now we download Berkeley DB:**  
 _can copy / paste each line exactly_  
