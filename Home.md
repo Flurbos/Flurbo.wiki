@@ -7,12 +7,14 @@ There is much to be done here, the help from any early adopters will be greatly 
 The development process will be a long one, with great advancements to come ( fair gambling protocol ), however currently the Flurbo's are more or less functional, With the below the next steps planned;
 
 - Proper release the Flurbos..  
-- Compile Windows QT wallet  
+- Compile Windows QT wallet  - Done
+- Creating Android wallet  
 - Obtain more seed nodes  
 - Compile MacOSX QT wallet  
-- Create gambling website (uneeded)(but couldn't hurt)  
 - Creating block explorer  
 - Submitting to exchanges  
+- Create gambling website (uneeded)(but couldn't hurt)  
 - probably more things but thats all I've written for now..  
 
-
+## Download  
+To download flurbo wallet goto https://github.com/flurbos/flurbo/wiki/Releases  
