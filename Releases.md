@@ -8,7 +8,7 @@ Currently haven't fully got Gitian signing worked out so files are not currently
 http://www.filedropper.com/flurbo-winsetup64  
 
 **32 bit**  
-_will add soon_  
+http://www.filedropper.com/flurbo-winsetup32  
 
 # Linux Tar ball  
 **64 bit**  
@@ -18,5 +18,5 @@ http://www.filedropper.com/flurbo-0121-linux64tar
 http://www.filedropper.com/flurbo-0121-linux32tar
 
 # Mac OSX  
-
+*_Actually having issues compiling till contact someone with macOSX.._*  
 Coming soon..  
