@@ -15,8 +15,25 @@ daemon=1
 server=1
 listen=1
 #optional below
-connect=139.59.238.49
-connect=174.138.82.68
+addnode=139.59.238.49
+addnode=174.138.82.68
+#thx ex_mac @bitcointalk.org
+addnode=107.223.161.13:8333
+addnode=129.13.252.36:32839
+addnode=136.243.139.120:38992
+addnode=139.59.238.49:8333
+addnode=144.217.10.217:33640
+addnode=174.138.82.68:8333
+addnode=202.108.211.56:47779
+addnode=47.89.252.244:16370
+addnode=51.15.164.53
+addnode=51.15.185.7:53694
+addnode=72.36.89.11:57062
+addnode=75.159.221.167:8333
+addnode=75.177.145.243:8333
+addnode=76.181.147.40:8333
+addnode=86.11.223.241:8333
+addnode=88.123.148.35:8333
 
 ```
 
