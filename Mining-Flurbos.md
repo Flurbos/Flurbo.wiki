@@ -75,3 +75,16 @@ _More info soon_
 # Linux  
 ## Ubuntu 
 _More info soon_
+
+# Block Explorer
+
+http://lpool.name/explorer/FLB
+
+# Mining Pool
+
+New Flurbo pool (sha256)
+http://lpool.name/pool/FLB
+
+-o stratum+tcp://sha.lpool.name:3333 -u <WALLET_ADDRESS> -p c=FLB,d=128
+
+Big thanks to ex_mac @ Bitcointalk.org [ Bounty/Donate: FCQeVsBt2BEzErv6Bo2oEzxkYbpPSshxcS (FLB) ]
