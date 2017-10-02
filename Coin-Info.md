@@ -4,8 +4,30 @@
 **Total Supply:** 21,000,000  
 **Coin Name:** Flurbo  
 **Ticker:** FLB  
+**Block Time: 10 minutes
+**Retarget Difficulty: 2016
+Harving interval: 210000
 **Coin Generation:** Proof of Work (POW)  
 **Algo:** SHA256  
 **Smallest Denomination:** 1 flurboshi _(may change..)_  
 **BlockExplorer:** [Flurblocks](http://flurblocks.mooo.com) _(temporary)_   
 _More information to come_  
+
+## Links:  
+# Mining Pools  
+http://lpool.name/pool/FLB  
+`-o stratum+tcp://sha.lpool.name:3333 -u <WALLET_ADDRESS> -p c=FLB,d=128`  
+
+https://pool.bilbotel.fr/  
+`-a sha256 -o stratum+tcp://pool.bilbotel.fr:3333 -u <WALLET_ADDRESS> -p c=FLB,stats`
+
+# Block Explorers  
+http://lpool.name/explorer/FLB  
+flurblocks.mooo.com _Unavailable alot_  
+
+# Bitcointalk Thread  
+https://bitcointalk.org/index.php?topic=2218539.0  
+
+# Exchanges  
+http://coinsmarkets.com/trade-BTC-FLB.htm  
+![Coinsmarkets Flurbo](https://coinsmarkets.com/api-190-FLB-BTC.png)  
