@@ -18,3 +18,6 @@ The development process will be a long one, with great advancements to come ( fa
 
 ## Download  
 To download flurbo wallet goto https://github.com/flurbos/flurbo/wiki/Releases  
+
+
+Follow us on twitter @FlurboWallet
