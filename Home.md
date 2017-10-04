@@ -22,3 +22,6 @@ To download flurbo wallet goto https://github.com/flurbos/flurbo/wiki/Releases
 
 
 Follow us on twitter @FlurboWallet
+
+And for more information view:
+https://github.com/Flurbos/Flurbo/wiki/Coin-Info
