@@ -6,16 +6,25 @@ There is much to be done here, the help from any early adopters will be greatly 
 
 The development process will be a long one, with great advancements to come ( fair gambling protocol ), however currently the Flurbo's are more or less functional, With the below the next steps planned;
 
-- Proper release the Flurbos..  - Done
-- Compile Windows QT wallet  - Done
-- Creating Android wallet 
-- Obtain more seed nodes  - Semi done
+### Completed  
+- Release on bitcointalk.org  
+- Compile Windows wallet  
+- Build working Android wallet _( Unreleased, but source is on the flurbos github. )_  
+- Create block explorer _( Done, although dodgy and just using Pools block explorers )_  
+- On an exchange _( www.coinsmarkets.com )_  
+- Get Mining Pool/s _( No official )_
+
+### Working on  
+- Obtain more seed nodes  
 - Compile MacOSX QT wallet  
-- Creating block explorer  - Done
-- Submitting to exchanges  - 1 exchange, in Process for more
+- Submitting to exchanges _( Waiting on many responses )_  
 - Create gambling website (uneeded)(but couldn't hurt)  
-- Advertise more
-- Get on more mining pools ( or create official one ).
+- Advertise more  
+
+### Todo  
+- Fix Bitcoin seeds connecting.  
+- Implement fair gambling protocol.  
+- More to be added..  
 
 ## Download  
 To download flurbo wallet goto https://github.com/flurbos/flurbo/wiki/Releases  
