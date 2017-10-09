@@ -1,3 +1,6 @@
+# Mining Pools
+Will soon add info on how to join mining pools.  
+
 # Windows  
 ## Flurbo-Qt  
 ### Running flurbo-qt
