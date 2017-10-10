@@ -10,7 +10,7 @@ http://www.filedropper.com/flurbo-winsetup64
 **32 bit**  
 http://www.filedropper.com/flurbo-winsetup32  
 
-# Linux Tar ball  *fixed*
+# Linux Tar ball
 **64 bit**  
 https://filetea.me/n3wFni4pwvYS0mlBVdF79kOBQ
 
