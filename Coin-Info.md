@@ -30,6 +30,7 @@ https://bitcointalk.org/index.php?topic=2218539.0
 http://coinsmarkets.com/trade-BTC-FLB.htm  
 ![Coinsmarkets Flurbo](https://coinsmarkets.com/api-190-FLB-BTC.png)  
 
-
+https://www.southxchange.com/Market/Book/FLB/BTC
+![SouthXchange](https://pbs.twimg.com/media/DL3AVX5U8AA_BNT.jpg)
 
 _More information to come_  
