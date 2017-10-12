@@ -12,10 +12,10 @@ http://www.filedropper.com/flurbo-winsetup32
 
 # Linux Tar ball
 **64 bit**  
-https://filetea.me/n3wFni4pwvYS0mlBVdF79kOBQ
+http://www.filedropper.com/flurbo-linux64tar
 
 **32 bit**  
-https://filetea.me/n3wx4qXcfZ1SOekmQGJ1rkOpQ
+http://www.filedropper.com/flurbo-linux32tar
 
 # Mac OSX  
 *_Actually having issues compiling till contact someone with macOSX.._*  
