@@ -2,7 +2,9 @@ For lack of better place,
 I will post some compiled files here for now.  
   
 Currently haven't fully got Gitian signing worked out so files are not currently signed.  
-  
+# Android Wallet
+[![Available on Play Store! search 'flurbo'](https://www.americanbeerbar.com/storage/app/media/logo_googleplay.png)](https://play.google.com/store/apps/details?id=com.flurbo.wallet)
+
 # Windows Installs  
 **64 bit**  
 http://www.filedropper.com/flurbo-winsetup64  
