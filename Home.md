@@ -11,7 +11,7 @@ The development process will be a long one, with great advancements to come ( fa
 - Compile Windows wallet  
 - Build working Android wallet _( Unreleased, but source is on the flurbos github. )_  
 - Create block explorer _( Done, although dodgy and just using Pools block explorers )_  
-- On an exchange _( www.coinsmarkets.com )_  
+- On some exchanges _( www.coinsmarkets.com, www.southxchange.com )_  
 - Get Mining Pool/s _( No official )_
 
 ### Working on  
