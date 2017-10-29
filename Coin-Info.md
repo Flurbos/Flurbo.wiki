@@ -26,7 +26,7 @@ https://pool.bilbotel.fr/
 `-a sha256 -o stratum+tcp://pool.bilbotel.fr:3333 -u <WALLET_ADDRESS> -p c=FLB,stats`
 
 ## Block Explorers  
-http://www.explorer.flurbo.xyz:3001  
+http://www.explorer.flurbo.xyz  
 http://lpool.name/explorer/FLB  
 
 ## Bitcointalk Thread  
