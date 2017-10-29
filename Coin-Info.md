@@ -11,6 +11,12 @@
 **Harving interval:** 210000  
 **Smallest Denomination:** 1 flurboshi _(may change..)_  
 
+# Wallets available:
+- Linux
+- Android __( on google play store)__
+- Paper
+- Windows
+
 # Links:  
 ## Mining Pools  
 http://lpool.name/pool/FLB  
@@ -20,6 +26,7 @@ https://pool.bilbotel.fr/
 `-a sha256 -o stratum+tcp://pool.bilbotel.fr:3333 -u <WALLET_ADDRESS> -p c=FLB,stats`
 
 ## Block Explorers  
+http://flurbo.prenges.rocks:3001/
 http://lpool.name/explorer/FLB  
 flurblocks.mooo.com _Unavailable alot_  
 
