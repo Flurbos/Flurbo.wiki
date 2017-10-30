@@ -6,7 +6,7 @@ I will post some compiled files here for now.
 **Changes:** 
 - More hardcoded seeds  
 - Added domain for flurbo-seeder  
-- Changed port from _(rpcport=8912, port=8913)_  
+- Changed port  _to rpcport=8912, port=8913_  
 
 **If you haven't updated yet, please do so!**  
 
