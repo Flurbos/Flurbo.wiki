@@ -20,7 +20,7 @@ Currently haven't fully got Gitian signing worked out so files are not currently
 [![Available on Play Store! search 'flurbo'](https://www.americanbeerbar.com/storage/app/media/logo_googleplay.png)](https://play.google.com/store/apps/details?id=com.flurbo.wallet)
 
 # Windows Installs  
-_These files are older updates_  
+_These files are an older version: 0.12.1_  
   
 **64 bit**  
 http://www.filedropper.com/flurbo-winsetup64  
@@ -29,7 +29,7 @@ http://www.filedropper.com/flurbo-winsetup64
 http://www.filedropper.com/flurbo-winsetup32  
 
 # Linux Tar ball
-_These files are older updates_  
+_These files are an older version: 0.12.1_  
   
 **64 bit**  
 http://www.filedropper.com/flurbo-linux64tar
