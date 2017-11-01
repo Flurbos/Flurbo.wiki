@@ -10,17 +10,18 @@ I will post some compiled files here for now.
 - Changed port  _to rpcport=8912, port=8913_  
 
 **If you haven't updated yet, please don't**  
-
-The Version 0.12.1 probably won't connect to any hardcoded nodes atm, but if you know peers that are running 0.12.1
-you can get there IP and add it to connect to them. 
-
 there may be some downtime, for the time being, i am trying as hard as i can to rectify this situation.
+
+
+
+The Version 0.12.1 has more blocks mined on lpool.name but downloading / running probably won't connect to any hardcoded nodes atm, but if you know peers that are running 0.12.1
+you can get there IP and add it to connect to them. 
 
 Ill post updates here, bitcointalk thread, discord and twitter.
 
 Update links:  
-[Windows](https://github.com/Flurbos/TestCompile/tree/master/CMPL/WINLATEST/out)  
-[Linux](https://github.com/Flurbos/TestCompile/tree/master/CMPL/LINUXLATEST/out)
+[Windows](https://github.com/Flurbos/RemovedForNow)  
+[Linux](https://github.com/Flurbos/TestCompile/RemovedForNow)
 
   
 Currently haven't fully got Gitian signing worked out so files are not currently signed.  
