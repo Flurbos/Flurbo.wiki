@@ -1,14 +1,22 @@
 For lack of better place,  
 I will post some compiled files here for now.  
 
-# New Version Available !!!  
-**Version:** 0.12.2  
+# - SORRY FOR NEW VERSION -
+**Version:** 0.12.2  [ BAD ]
 **Changes:** 
+- ** Messed up the network **
 - More hardcoded seeds  
 - Added domain for flurbo-seeder  
 - Changed port  _to rpcport=8912, port=8913_  
 
-**If you haven't updated yet, please do so!**  
+**If you haven't updated yet, please don't**  
+
+The Version 0.12.1 probably won't connect to any hardcoded nodes atm, but if you know peers that are running 0.12.1
+you can get there IP and add it to connect to them. 
+
+there may be some downtime, for the time being, i am trying as hard as i can to rectify this situation.
+
+Ill post updates here, bitcointalk thread, discord and twitter.
 
 Update links:  
 [Windows](https://github.com/Flurbos/TestCompile/tree/master/CMPL/WINLATEST/out)  
